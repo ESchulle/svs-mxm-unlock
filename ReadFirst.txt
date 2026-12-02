@@ -1,0 +1,4 @@
+DO NOT USE BOTH, ONE WILL OVERWRITE THE OTHER
+
+MalexMale	-	With female audio for all default male personalities
+MalexMale_S	-	No audio for all default male personalities
