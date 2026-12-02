@@ -4,8 +4,8 @@ Enables **Male x Male H-scenes** and possibly more scenes too (in early testing)
 
 ## Two Versions of the mod
 
-`Silent` SVS_MalexMale_S_v1.0 for all males to be silent in hscenes <br>
-`"Deeper tone" female breath sounds` SVS_MalexMale_S_v1.0 for all males to moan and make noises in hscenes
+**Silent** `SVS_MalexMale_S_v1.0` for all males to be silent in hscenes <br>
+**"Deeper tone" female breath sounds** `SVS_MalexMale_v1.0` for all males to moan and make noises in hscenes
 
 !! NONE PLAY NORMAL DIALOGUE IN SCENES !!
 
